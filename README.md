@@ -1,24 +1,18 @@
-# CES-Based Analysis of Tariff Shocks and Trade Reallocation
+# Vietnam’s share of U.S. imports and its response to tariff shocks
 
 [简体中文](README.zh-CN.md)
 
-**Evidence from Vietnam, 2010-2024**
-
-This research report combines a verified 2010-2024 trade series, a symmetric growth decomposition, and a transparent three-origin import-demand model. It examines how Vietnam can gain market access during trade fragmentation while remaining exposed to production costs, policy reversal, and limited domestic value capture.
+U.S. goods imports from Vietnam rose from $46.48 billion in 2017 to $136.32 billion in 2024. At the average market size across those two years, Vietnam’s 2.19 percentage point share gain accounts for $61.36 billion, or **68.30%** of the increase. Market expansion accounts for the remaining $28.48 billion.
 
 ![Observed U.S. import indices and market shares for Vietnam and China, 2010-2024. Vietnam gains share while China's share declines after 2018.](figures/trade_reallocation.png)
 
-## Main findings
+## [Sources of import growth](results/growth_decomposition.csv)
 
-| Evidence | Result | Interpretation |
-|---|---|---|
-| Historical data | U.S. goods imports from Vietnam rose from **USD 46.48bn to USD 136.32bn** between 2017 and 2024 | Nominal expansion of **193.30%**, or **16.62%** annually |
-| Market position | Vietnam's U.S. import share rose from **1.99% to 4.18%**; China's fell from **21.59% to 13.49%** | A change in sourcing composition; aggregate data do not identify its causes |
-| Growth accounting | **USD 61.36bn**, or **68.30%**, of Vietnam's increase is the symmetric share-shift component | An accounting decomposition, not a tariff treatment effect |
-| Illustrative model | A 25% China tariff raises Vietnam customs receipts by **11.78%** at elasticity 4 and 2017 weights | A conditional comparative-static result, not a historical estimate |
-| Cost sensitivity | A **3.86%** Vietnam cost increase eliminates that modeled receipt gain | Benefits depend on relative costs and competing suppliers |
+Vietnam gained 1.21 percentage points of market share in 2010–2017. Over the next seven years its share rose faster, even as compound annual growth in nominal shipments slowed from 17.68% to 16.62%. The difference reflects changes in overall U.S. import demand.
 
-The analytical conclusion is conditional: export reallocation can create opportunities, but gross shipments alone cannot establish higher productivity, greater domestic income, tariff circumvention, or global welfare gains.
+## [How much can costs rise before the tariff advantage disappears?](results/scenario_grid.csv)
+
+Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to Vietnam or to other suppliers. A three-origin CES model holds spending fixed and uses 2017 expenditure weights and a substitution elasticity of 4. At unchanged costs, Vietnamese shipment value rises **11.78%** above the tariff-free baseline. A **3.86%** cost increase erases the gain. At a 5% cost increase, shipment value falls **3.15%** below baseline.
 
 ## Read the study
 
@@ -61,8 +55,6 @@ python -m unittest discover -s tests -v
 python scripts/validate.py
 ```
 
-## Scope and provenance
+## Sources
 
-This is a descriptive study with an implemented scenario analysis. It does not estimate a causal tariff effect or a general-equilibrium welfare effect. The historical window ends in 2024; the Census extract was retrieved on **6 November 2026** and includes subsequent revisions. Scenario tariff rates are hypothetical wedges relative to a normalized benchmark, not a reconstruction of statutory tariff schedules.
-
-The supplied PDF established the research topic and initial arguments. The public project replaces conflicting statistics and unverified claims with traceable evidence; the original PDF remains outside the published files. See the [evidence audit](docs/en/evidence-audit.md). Third-party data and references retain their source attribution; no blanket license is asserted over external material.
+The U.S. Census Bureau series covers 2010–2024 and incorporates revisions available on 6 November 2026. The [evidence audit](docs/en/evidence-audit.md) reconciles discrepancies in the original report. Estimating the historical tariff effect would require product-level exposure data.

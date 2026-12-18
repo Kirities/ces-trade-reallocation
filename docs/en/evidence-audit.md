@@ -2,7 +2,7 @@
 
 [中文版本](../zh-CN/evidence-audit.md)
 
-The supplied 23-page PDF is the conceptual starting point. Its research questions concern trade conflict, Vietnam's adjustment, comparative advantage, investment, and cooperation. The public report develops those questions while correcting the evidence and limits of inference. Page numbers below refer to the supplied PDF. Administrative material and similarity-report pages are not research evidence and are not reproduced.
+The table traces each revision to its location in the original 23-page report and identifies the source or measurement convention used to resolve it.
 
 | Location | Issue in supplied material | Treatment in this project |
 |---|---|---|

@@ -1,4 +1,4 @@
-# CES-Based Analysis of Tariff Shocks and Trade Reallocation
+# Vietnam’s share of U.S. imports and its response to tariff shocks
 
 [中文版本](../zh-CN/report.md) · [Methods](methods.md) · [Evidence audit](evidence-audit.md)
 
@@ -6,15 +6,17 @@
 
 ## Abstract
 
-Vietnam's export expansion during U.S.-China trade tensions raises a development question: when does a change in sourcing translate into durable domestic value creation? This study constructs a consistent annual U.S. goods-trade series for Vietnam, China, and the world over 2010-2024. U.S. imports from Vietnam increased from USD 46.48 billion in 2017 to USD 136.32 billion in 2024, while Vietnam's import share rose by 2.19 percentage points. A symmetric decomposition assigns USD 28.48 billion of the increase to U.S. import-market expansion and USD 61.36 billion to Vietnam's changing share. These are accounting results. A three-origin constant-elasticity-of-substitution model then isolates the relative-price mechanism under explicitly hypothetical assumptions. With 2017 weights, elasticity 4, and a 25% tariff on China, Vietnam's customs receipts rise by 11.78%, but a 3.86% increase in Vietnam's producer costs eliminates this gain. Gross shipment growth therefore provides an incomplete development metric. Domestic supplier links, productive investment, market diversification, and transparent origin administration determine how opportunities can support longer-term upgrading and cooperation.
+U.S. goods imports from Vietnam rose from $46.48 billion in 2017 to $136.32 billion in 2024. At the average market size across those two years, Vietnam’s 2.19 percentage point share gain accounts for $61.36 billion, or **68.30%** of the increase. Market expansion accounts for the remaining $28.48 billion.
 
-## 1. Research question and analytical position
+Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to Vietnam or to other suppliers. A three-origin CES model holds spending fixed and uses 2017 expenditure weights and a substitution elasticity of 4. At unchanged costs, Vietnamese shipment value rises **11.78%** above the tariff-free baseline. A **3.86%** cost increase erases the gain. At a 5% cost increase, shipment value falls **3.15%** below baseline.
 
-Trade restrictions directed at a large supplier can redirect purchasing toward other economies. A third-country exporter may gain even while importing consumers face higher prices and international production becomes more fragmented. These effects must be assessed at different levels: bilateral trade, domestic income, and global resource allocation.
+## 1. When did Vietnam begin gaining market share?
+
+Vietnam gained 1.21 percentage points of market share in 2010–2017. Over the next seven years its share rose faster, even as compound annual growth in nominal shipments slowed from 17.68% to 16.62%. The difference reflects changes in overall U.S. import demand.
 
 This report asks three linked questions. First, how large was Vietnam's observed expansion relative to the overall U.S. import market? Second, under what cost and market-access conditions does a tariff against China increase Vietnam's receipts? Third, which additional evidence is needed to connect these gains to industrial upgrading and SDG 17?
 
-The study is descriptive and mechanism based. It does not identify a treatment effect. Its contribution is an integrated, auditable separation of observed reallocation, arithmetic decomposition, and conditional model implications. The historical window remains 2010-2024 even though the source pages now contain later observations. This avoids conflating the original episode with later policy regimes.
+The historical decomposition uses observed changes in market size and market shares. The model holds the import budget fixed to isolate the response to relative prices.
 
 ## 2. Economic mechanisms and related evidence
 
@@ -54,7 +56,7 @@ The share component is informative because it removes the simple explanation tha
 
 Alternative windows are included in the output table: 2010-2017, 2017-2019, 2019-2024, 2020-2024, and 2022-2023. These windows show why a single selected baseline should not substitute for a research design. No significance tests or confidence intervals are attached to identities calculated from published totals.
 
-## 6. A transparent mechanism experiment
+## 6. How tariffs and production costs affect sourcing
 
 The scenario model allocates a fixed USD 100 of tariff-inclusive import expenditure across Vietnam, China, and the rest of the world. It uses [Armington's origin-differentiation principle](https://www.elibrary.imf.org/view/journals/024/1969/001/article-A007-en.xml), normalized benchmark prices, and observed expenditure weights. Elasticities and tariff wedges are assumptions, not estimates.
 
@@ -96,4 +98,4 @@ A stronger causal study would assemble U.S. HS-product-by-origin monthly imports
 
 ## 10. Conclusion
 
-Vietnam's observed market-share gain is substantial and survives adjustment for overall U.S. import expansion. Its cause and domestic developmental value cannot be read directly from gross shipments. The implemented mechanism experiment shows how relative-price opportunities can be reversed by modest cost increases or a new tariff on Vietnam. Durable upgrading therefore requires evidence of productivity, domestic linkages, and resilient market access in addition to rising exports.
+Vietnam’s share gain accounts for over two thirds of import growth in 2017–2024. Competition from other suppliers limits the cost increase Vietnamese exporters can absorb in the model. Measuring the longer-term benefits to Vietnam would require tracking local purchases, employment and productivity at exporting firms.
