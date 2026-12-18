@@ -1,6 +1,8 @@
-# Vietnam’s share of U.S. imports and its response to tariff shocks
+# How Vietnam captured a larger share of U.S. imports
 
-[简体中文](README.zh-CN.md)
+*Trade growth decomposition and tariff scenarios in a three-origin CES model*
+
+[简体中文](README.zh-CN.md) · [Full report](docs/en/report.md) · [Python analysis](src/trade_model.py)
 
 U.S. goods imports from Vietnam rose from $46.48 billion in 2017 to $136.32 billion in 2024. At the average market size across those two years, Vietnam’s 2.19 percentage point share gain accounts for $61.36 billion, or **68.30%** of the increase. Market expansion accounts for the remaining $28.48 billion.
 
