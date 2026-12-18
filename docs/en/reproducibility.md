@@ -4,7 +4,7 @@
 
 ## Execution
 
-Run commands from the repository root. Python 3.12 is the tested interpreter; the analytical scripts and tests use only the standard library. Figure rendering additionally needs the exact versions in `requirements.txt`.
+Run commands from the repository root. Python 3.14.7 is the tested interpreter; the analytical scripts and tests use only the standard library. Figure rendering additionally needs the exact versions in `requirements.txt`.
 
 ```sh
 python scripts/analyze.py
@@ -46,3 +46,5 @@ PNG files support ordinary repository viewing; SVG preserves editable vectors an
 The validator checks source-hash agreement, unique complete partner-year keys, finite values, balance arithmetic within rounding tolerance, positive residual imports, shares, decomposition identities, full-grid scenario reconstruction, the analytical cost threshold, bilingual document presence, relative Markdown links, and PNG/SVG existence. Unit tests cover baseline recovery, tariff/customs accounting, uniform price scaling, uniform tariffs, cost sensitivity, and invalid inputs. Figures were also inspected visually.
 
 These checks establish internal consistency and actual local execution. They do not establish human review, causal identification, an independently audited source dataset, general-equilibrium validity, or acceptance by a journal. A clean-environment package installation on another machine is not inferred from the local run.
+
+`results/supply_equilibrium.csv` records the price, quantity and receipt changes relative to each tariff-free benchmark, the fixed-price percentage gain, the CES price index and tariff revenue per 100 spent. Validation checks coverage, market clearing and the price–volume identity. The supply grid is separate from the 864 retained-value rows.

@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "python": "3.12.14",
+  "python": "3.14.7",
   "checks": {
     "source_hash": true,
     "complete_unique_45_rows": true,
@@ -15,7 +15,9 @@
     "benchmark_matches_summary": true,
     "bilingual_document_pairs": true,
     "relative_links_resolve": true,
-    "four_png_and_svg_pairs": true
+    "supply_cases": true,
+    "supply_clearing": true,
+    "five_png_and_svg_pairs": true
   },
   "broken_links": [],
   "annual_records": 45,

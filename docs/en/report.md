@@ -8,13 +8,15 @@
 
 U.S. goods imports from Vietnam rose from $46.48 billion in 2017 to $136.32 billion in 2024. At the average market size across those two years, Vietnam’s 2.19 percentage point share gain accounts for $61.36 billion, or **68.30%** of the increase. Market expansion accounts for the remaining $28.48 billion.
 
-Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to Vietnam or to other suppliers. A three-origin CES model holds spending fixed and uses 2017 expenditure weights and a substitution elasticity of 4. At unchanged costs, Vietnamese shipment value rises **11.78%** above the tariff-free baseline. A **3.86%** cost increase erases the gain. At a 5% cost increase, shipment value falls **3.15%** below baseline.
+How much additional output would a tariff advantage generate? A three-origin CES model fixes U.S. spending, uses 2017 import shares and sets the substitution elasticity to four. A hypothetical 25% tariff on China raises Vietnamese receipts by **11.78%** at fixed producer prices. An independent Vietnamese cost increase of **3.86%** erases the gain. At 5%, receipts fall **3.15%** below baseline.
+
+With unit supply elasticity in Vietnam, the same tariff raises shipment volume by **2.28%** and export revenue by **4.62%**. Under fixed capacity, revenue still grows 2.87% entirely through prices.
 
 ## 1. When did Vietnam begin gaining market share?
 
 Vietnam gained 1.21 percentage points of market share in 2010–2017. Over the next seven years its share rose faster, even as compound annual growth in nominal shipments slowed from 17.68% to 16.62%. The difference reflects changes in overall U.S. import demand.
 
-This report asks three linked questions. First, how large was Vietnam's observed expansion relative to the overall U.S. import market? Second, under what cost and market-access conditions does a tariff against China increase Vietnam's receipts? Third, which additional evidence is needed to connect these gains to industrial upgrading and SDG 17?
+A rising share can reflect a shift toward Vietnamese producers, a change in the mix of goods purchased or a rise in relative prices. The distinction matters for industrial policy because each channel places different demands on workers and suppliers.
 
 The historical decomposition uses observed changes in market size and market shares. The model holds the import budget fixed to isolate the response to relative prices.
 
@@ -22,11 +24,11 @@ The historical decomposition uses observed changes in market size and market sha
 
 The [USTR Section 301 action archive](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions) establishes the relevant policy setting. A tariff changes the importing buyer's relative price; it does not by itself alter the exporting country's underlying technology or factor endowment. Tariff-induced sourcing and comparative advantage may overlap, but they are different concepts.
 
-[Choi and Nguyen (2023)](https://doi.org/10.1111/1468-0106.12435) examine trade diversion to Vietnam using more disaggregated evidence. [Dang, Krishna, and Zhao (2023)](https://www.nber.org/papers/w31922) also investigate third-country responses and product heterogeneity. Their research motivates a relative-price channel; this repository does not replicate their identification strategies or import their estimated coefficients.
+Product-level studies of trade diversion and heterogeneous third-country responses motivate the relative-price experiment. The scenarios use a range of assumed elasticities to examine how strongly the results depend on substitution across origins. [Choi and Nguyen (2023)](https://doi.org/10.1111/1468-0106.12435) [Dang, Krishna, and Zhao (2023)](https://www.nber.org/papers/w31922)
 
-Four mechanisms can operate simultaneously. Buyers may switch suppliers without moving factories. Firms may expand existing Vietnamese plants. New investment may establish additional productive capacity. Goods may also be rerouted, with lawful origin determination depending on the actual production process and applicable rules. Aggregate bilateral totals cannot measure the proportions of these mechanisms or establish unlawful conduct.
+Buyers can switch suppliers, existing plants can expand, and investors can build new capacity. Rerouting is another possibility. Distinguishing these channels requires firm-level production records and product-specific origin evidence.
 
-The factor-endowment perspective helps organize hypotheses about labor-intensive production and assembly tasks. However, electronics exports are not a direct measure of domestic technological sophistication. Capital intensity, imported components, task content, and firm productivity require separate measurement. Gross capital formation is an investment flow and cannot substitute for a capital-stock-per-worker measure.
+For electronics in particular, the division of tasks matters. A rise in assembly exports may increase demand for labour locally while much of the component value originates abroad. Local procurement and value added per worker would help assess upgrading.
 
 ## 3. Data and descriptive design
 
@@ -44,7 +46,7 @@ Between 2017 and 2024, imports from Vietnam increased by USD 89.84 billion, or 1
 
 Vietnam's expansion also predates 2018. A comparison that treats its entire subsequent increase as a new tariff benefit would omit the earlier growth trajectory. In addition, imports from Vietnam fell from USD 127.45 billion in 2022 to USD 114.38 billion in 2023 before recovering to USD 136.32 billion in 2024. Market access did not guarantee uninterrupted expansion.
 
-The bilateral U.S. goods deficit with Vietnam was USD 123.25 billion in 2024. This is a trade-accounting balance. It is not a measure of national welfare, bilateral indebtedness, unfairness, or Vietnamese domestic value added.
+The U.S. goods deficit with Vietnam reached USD 123.25 billion in 2024. The balance records gross bilateral flows, including the value of inputs sourced elsewhere.
 
 ## 5. How much growth reflects a larger market?
 
@@ -52,7 +54,7 @@ Write Vietnam shipments as total U.S. imports multiplied by Vietnam's import sha
 
 ![Market growth contributes USD 28.48bn and share shifts USD 61.36bn to the USD 89.84bn increase.](../../figures/growth_decomposition.png)
 
-The share component is informative because it removes the simple explanation that Vietnam merely followed a proportionally expanding U.S. market. It does not remove confounding from sector composition, investment already underway, logistics, exchange rates, pandemic disruptions, or other agreements. Calling it the effect of the trade war would exceed the design.
+The share component measures growth beyond proportional expansion of the U.S. market. It combines shifts in product composition, investment, relative prices and logistics with any tariff response. The 68.30% figure therefore describes the allocation of observed growth across accounting components.
 
 Alternative windows are included in the output table: 2010-2017, 2017-2019, 2019-2024, 2020-2024, and 2022-2023. These windows show why a single selected baseline should not substitute for a research design. No significance tests or confidence intervals are attached to identities calculated from published totals.
 
@@ -62,7 +64,7 @@ The scenario model allocates a fixed USD 100 of tariff-inclusive import expendit
 
 Under the benchmark scenario, a hypothetical 25% tariff on China increases Vietnam's customs receipts by 11.78%. Vietnam's expenditure share rises from 1.99% to 2.22%; the import-bundle price index rises by 3.78%; and the fixed-budget real import bundle falls by 3.64%. Tariff revenue is USD 2.47 per USD 100 of expenditure. This revenue is recorded separately, and is not assumed to be rebated into demand.
 
-These outcomes illustrate why a third country's receipt gain can coexist with an importing buyer's purchasing-power loss. They are not national or global welfare estimates. Domestic U.S. production, retaliation, factor income, investment, exchange rates, and input-output networks are absent.
+Higher Vietnamese receipts coexist with lower purchasing power for U.S. buyers. Evaluating aggregate welfare would additionally require domestic production, factor incomes, retaliation and the use of tariff revenue.
 
 ![Illustrative cost and domestic value-added sensitivities.](../../figures/scenario_sensitivity.png)
 
@@ -72,13 +74,31 @@ The scenario grid varies the calibration year (2017, 2019, 2024), substitution e
 
 ![Boundary between positive and negative receipt changes in the illustrative cost-tariff space.](../../figures/cost_tariff_frontier.png)
 
+### 6.1 How much of the gain requires additional production?
+
+The fixed-price experiment allows Vietnamese suppliers to expand at unchanged prices. To isolate capacity constraints, a second experiment fixes competing producer prices and lets the Vietnamese export price clear the market. Each supply curve passes through the initial allocation. Only the tariff on China changes. The [216 equilibria](../../results/supply_equilibrium.csv) combine three sets of weights, four substitution elasticities, three tariffs and six supply responses.
+
+![Price increases diminish as supply becomes more responsive. Volume and gross receipts increase.](../../figures/supply_equilibrium.png)
+
+| Supply elasticity | Price change | Volume change | Receipt change |
+|---:|---:|---:|---:|
+| 0 | 2.87% | 0.00% | 2.87% |
+| 1 | 2.28% | 2.28% | 4.62% |
+| 2 | 1.89% | 3.82% | 5.79% |
+| 10 | 0.80% | 8.32% | 9.19% |
+| Fixed price limit | 0.00% | 11.78% | 11.78% |
+
+With 2017 weights and substitution elasticity four, even a supply elasticity of ten leaves volume growth 3.46 percentage points below the fixed-price limit. When capacity binds, suppliers can charge more for existing output. Sales revenue can therefore grow without additional output or jobs. Unit elasticity divides log revenue growth equally between price and volume, with an interaction in percentage changes.
+
+The 2.87% clearing price increase at fixed capacity lies below the 3.86% revenue boundary. At the former price the initial quantity still sells. At the latter, volume has already declined enough to offset higher prices. An autonomous cost increase shifts the supply schedule, whereas demand diversion moves suppliers along it. Both mechanisms can raise prices while having opposite implications for volume.
+
 ## 7. From export revenue to domestic value capture
 
-The retained-value proxy multiplies Vietnam customs receipts by an assumed domestic value-added fraction. This deliberately separates a gross-sales opportunity from local value creation. It does not measure national disposable income, foreign profit repatriation, environmental damage, opportunity cost, or the distribution of wages and profits.
+The domestic value proxy multiplies Vietnamese customs value by an assumed local value-added fraction. Holding that fraction fixed makes the percentage gain identical to gross receipt growth. An improvement in local sourcing would instead change both the fraction and potentially the cost of production.
 
-Investment can generate new capital, employment, training, and supplier demand even when market access is part of the motivation. Relocation therefore cannot be classified as purely zero-sum or economically empty without additional evidence. Conversely, growing FDI disbursement cannot establish domestic spillovers by itself. Productive linkages require information on local procurement, technical assistance, wage progression, and domestic-firm productivity.
+Evidence of spillovers would include supplier training, wage progression, technical assistance and productivity improvements among domestic firms. Tracking these outcomes alongside disbursements would clarify how investment affects local capabilities.
 
-The [World Bank's Viet Nam 2045 report](https://www.worldbank.org/en/country/vietnam/publication/viet-nam-2045-trading-up-in-a-changing-world) identifies domestic supplier connections, skills, services, deeper integration, and resilient production as priorities. These institutional findings support investigating upgrading constraints; they do not validate every numerical assertion in the supplied document. This project does not estimate an FDI effect or reproduce unverified FDI and productivity series.
+The World Bank identifies domestic supplier connections, skills, services and deeper integration as priorities for Vietnam. These priorities suggest linking customs records to enterprise surveys to trace purchases and employment along the supply chain. [World Bank's Viet Nam 2045 report](https://www.worldbank.org/en/country/vietnam/publication/viet-nam-2045-trading-up-in-a-changing-world)
 
 ## 8. SDG 17 and policy interpretation
 
@@ -88,14 +108,14 @@ The framework implies three assessment criteria. Market access should be predict
 
 Supplier development, worker skills, reliable infrastructure, diversified export markets, and transparent customs processes address these criteria. They are proposed priorities derived from the mechanisms and institutional evidence, not evaluated policy interventions. Environmental and distributional outcomes remain necessary parts of any subsequent assessment.
 
-The claim that trade wars can never be justified does not follow from bilateral totals. Assessing security objectives, market-power arguments, or externalities requires explicit objectives, counterfactual instruments, retaliation, and dynamic effects. This study supports a narrower conclusion: a third country's export gains are insufficient evidence that trade conflict improves aggregate welfare or cooperation.
-
 ## 9. Limitations and a feasible empirical extension
 
-Aggregate annual data do not identify tariff exposure, product-level substitution, domestic value added, firm relocation, or circumvention. The CES model assumes separability and constant substitution, treats the rest of the world as one origin, abstracts from pre-existing tariffs, and does not solve supply or investment decisions. The domestic-value fraction is exogenous; varying it does not model upgrading costs.
+Aggregate annual data do not identify tariff exposure, product-level substitution, domestic value added, firm relocation, or circumvention. The CES model assumes separability and constant substitution, treats the rest of the world as one origin, abstracts from pre-existing tariffs, and holds competing supply prices and investment fixed. The domestic-value fraction is exogenous; varying it does not model upgrading costs.
 
 A stronger causal study would assemble U.S. HS-product-by-origin monthly imports, tariff-list implementation dates and exclusions, unit values, and Vietnamese production and input data. Product-level exposure could be compared across tariff rounds using event-time interactions and suitable origin/product/time controls. Pre-trend diagnostics, anticipation windows, product-code concordances, clustered uncertainty, and placebo outcomes would be necessary. Common untreated-origin assumptions are demanding because trade diversion itself affects comparison countries. This design is proposed and has not been executed.
 
 ## 10. Conclusion
 
-Vietnam’s share gain accounts for over two thirds of import growth in 2017–2024. Competition from other suppliers limits the cost increase Vietnamese exporters can absorb in the model. Measuring the longer-term benefits to Vietnam would require tracking local purchases, employment and productivity at exporting firms.
+Changing market share accounts for 68.30% of the 2017–2024 increase in U.S. imports from Vietnam. The earlier rise in share and the contraction in 2023 show why attributing this entire component to tariffs would require a much stronger historical counterfactual.
+
+In the tariff experiment, allowing a unit supply elasticity reduces the revenue response from 11.78% to 4.62%, with only 2.28% more output. At fixed capacity the entire gain comes from prices. Assessing industrial upgrading therefore begins with matched product prices and quantities and extends to the domestic purchases and employment associated with new production.

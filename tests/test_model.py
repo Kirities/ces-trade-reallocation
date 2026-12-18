@@ -34,4 +34,29 @@ class ModelTests(unittest.TestCase):
         for kwargs in [{'sigma':1},{'sigma':float('nan')},{'sigma':4,'costs':(0,1,1)},{'sigma':4,'tariffs':(-1,0,0)}]:
             with self.assertRaises(ValueError): allocate(self.w,**kwargs)
 
-if __name__=='__main__': unittest.main()
+
+class SupplyTests(unittest.TestCase):
+    def test_market_clears_and_budget_balances(self):
+        from trade_model import clear_supply
+        weights = (.02, .22, .76)
+        previous = 1.2
+        for elasticity in (0, .5, 1, 2, 5, 10):
+            price, quantity, market = clear_supply(weights, 4, .25, elasticity)
+            self.assertAlmostEqual(quantity, price ** elasticity)
+            self.assertAlmostEqual(price * quantity * 2, market.customs[0])
+            self.assertAlmostEqual(sum(market.customs) + market.tariff_revenue, 100)
+            self.assertLess(price, previous)
+            previous = price
+
+    def test_zero_shock_and_invalid_supply(self):
+        from trade_model import clear_supply
+        weights = (.02, .22, .76)
+        p, q, _ = clear_supply(weights, 4, 0, 2)
+        self.assertAlmostEqual(p, 1)
+        self.assertAlmostEqual(q, 1)
+        with self.assertRaises(ValueError):
+            clear_supply(weights, 4, .25, -1)
+
+
+if __name__ == '__main__':
+    unittest.main()

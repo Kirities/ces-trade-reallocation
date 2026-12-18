@@ -55,3 +55,16 @@ For an assumed fraction $\lambda\in\{0.25,0.50,0.75\}$, define $A_V=\lambda B_V$
 The Cartesian grid has 3 calibration years, 4 elasticities, 3 China tariffs, 2 Vietnam tariffs, and 4 Vietnam costs: 288 allocations. Adding 3 domestic-content fractions produces 864 rows. Plotting scripts also evaluate a deterministic fine grid for the displayed cost curves and frontier; these display calculations are not additional observations or estimated uncertainty.
 
 The model assumes fixed nominal import expenditure, identical substitution elasticity across origins, unchanged origin preferences, perfectly elastic producer prices except for imposed cost shifts, full tariff transmission, and an aggregated rest of world. There is no domestic U.S. alternative, income feedback, retaliation, investment dynamics, endogenous capacity, input network, or bilateral exchange rate. Calibration matches benchmark shares by construction and does not validate the model's response parameters. Sensitivity ranges are neither estimated confidence intervals nor forecasts.
+
+## Market clearing with a finite supply response
+
+Let $p$ denote the Vietnamese producer price relative to its initial value. Normalise volume by initial quantity and set the tariff on Vietnam to zero. With $B=w_C(1+\tau)^{1-\sigma}+w_R$, demand and supply satisfy
+
+$$
+q_D(p)=\frac{p^{-\sigma}}{w_Vp^{1-\sigma}+B},
+\qquad q_S(p)=p^\eta,\quad \eta\ge0.
+$$
+
+The log derivative of demand is $-\sigma+(\sigma-1)s_V(p)<0$, where $s_V$ is the Vietnamese expenditure share. Supply is nondecreasing. For a nonnegative tariff, demand at one is at least one. At $p=q_D(1)$, declining gross receipts imply demand at most one. These bounds bracket the unique crossing. The solver bisects 80 times and exports $100(p-1)$, $100(q-1)$ and $100(pq-1)$. At zero tariff the bracket collapses. As $\eta$ rises, a smaller price increase clears the market and the fixed-price allocation is approached.
+
+Only the Vietnam market has an upward-sloping supply option. Other producer prices, import expenditure and the number of varieties stay fixed. The schedule contains no investment lag or explicit production costs. Recovering producer surplus from revenue would require additional assumptions.

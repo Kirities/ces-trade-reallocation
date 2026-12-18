@@ -33,6 +33,20 @@ def main():
         decomposition.append(dict(start=start,end=end,change_musd=v1-v0,market_size_musd=market,share_shift_musd=share,cagr=(v1/v0)**(1/(end-start))-1,share_change_pp=100*(s1-s0)))
     write_csv(out/'growth_decomposition.csv',decomposition)
     cfg=json.loads((ROOT/'config/scenarios.json').read_text())
+    from trade_model import clear_supply
+    supply = []
+    for y, sigma, tariff, elasticity in itertools.product(
+            cfg['calibration_years'], cfg['elasticities'], cfg['china_tariffs'], cfg['supply_elasticities']):
+        row = next(r for r in annual if r['year'] == y)
+        v, c = row['vietnam_share'], row['china_share']
+        weights = (v, c, 1-v-c)
+        p, q, market = clear_supply(weights, sigma, tariff, elasticity)
+        fixed = allocate(weights, sigma, (0, tariff, 0))
+        supply.append(dict(year=y, sigma=sigma, china_tariff=tariff, supply_elasticity=elasticity,
+                           price_pct=100*(p-1), quantity_pct=100*(q-1),
+                           receipts_pct=market.customs[0]/v-100, fixed_price_pct=fixed.customs[0]/v-100,
+                           price_index=market.price_index, tariff_revenue_per_100=market.tariff_revenue))
+    write_csv(out/'supply_equilibrium.csv', supply)
     scenarios=[]
     for y,sigma,tc,tv,cv in itertools.product(cfg['calibration_years'],cfg['elasticities'],cfg['china_tariffs'],cfg['vietnam_tariffs'],cfg['vietnam_cost_multipliers']):
         a=next(r for r in annual if r['year']==y)

@@ -16,6 +16,8 @@ Vietnam gained 1.21 percentage points of market share in 2010–2017. Over the n
 
 Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to Vietnam or to other suppliers. A three-origin CES model holds spending fixed and uses 2017 expenditure weights and a substitution elasticity of 4. At unchanged costs, Vietnamese shipment value rises **11.78%** above the tariff-free baseline. A **3.86%** cost increase erases the gain. At a 5% cost increase, shipment value falls **3.15%** below baseline.
 
+With unit supply elasticity in Vietnam, the same tariff raises shipment volume by **2.28%** and export revenue by **4.62%**. Under fixed capacity, revenue still grows 2.87% entirely through prices.
+
 ## Read the study
 
 - [Research report](docs/en/report.md): question, evidence, interpretation, investment mechanisms, and cooperation implications.
@@ -26,7 +28,7 @@ Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to
 
 ## Analytical artifacts
 
-The repository contains **45 annual partner-year observations**, **288 parameterized import allocations**, and **864 scenario records** after adding three assumed domestic value-added shares. Four figures are provided in PNG and editable SVG. All numerical analysis runs offline from the archived extract.
+The repository contains **45 annual partner-year observations**, **288 parameterized import allocations**, and **864 scenario records** after adding three assumed domestic value-added shares. Five figures are provided in PNG and editable SVG. All numerical analysis runs offline from the archived extract.
 
 | Path | Purpose |
 |---|---|
@@ -40,7 +42,7 @@ The repository contains **45 annual partner-year observations**, **288 parameter
 
 ## Reproduce
 
-Python 3.12 is the tested interpreter. From this repository's root:
+Python 3.14.7 is the tested interpreter. From this repository's root:
 
 ```sh
 python -m venv .venv

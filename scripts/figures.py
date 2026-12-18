@@ -68,3 +68,22 @@ ax.set(xlabel='Vietnam producer-cost increase (%)',ylabel='Illustrative China ta
 fig.colorbar(im,ax=ax,label='Vietnam customs receipts change (%)')
 export(fig,'cost_tariff_frontier','Illustrative CES model; 2017 weights, elasticity = 4, Vietnam tariff = 0%. Black line is the numerically evaluated zero-gain contour.')
 print('Rendered 4 figures in PNG and SVG')
+supply = read("supply_equilibrium.csv")
+benchmark = json.loads((ROOT/"config/scenarios.json").read_text())["benchmark"]
+sample = [r for r in supply if all(r[k] == benchmark[k] for k in ("year","sigma","china_tariff"))]
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.8))
+fig.subplots_adjust(left=.075, right=.975, bottom=.22, top=.79, wspace=.28)
+for ax, fields, title in [
+    (axes[0], [("price", "Producer price", ORANGE, "s--"), ("quantity", "Shipments", BLUE, "o-")],
+     "A   Price and volume adjustment"),
+    (axes[1], [("receipts", "Gross receipts", GREEN, "o-")], "B   Export revenue")]:
+    for key, label, color, style in fields:
+        ax.plot(range(len(sample)), [r[key+"_pct"] for r in sample], style, color=color, label=label)
+    ax.set_xticks(range(len(sample)), [f"{r['supply_elasticity']:g}" for r in sample])
+    ax.set(title=title, xlabel="Supply elasticity (discrete cases)", ylabel="Change from baseline (%)", ylim=(-.6, 13))
+    ax.grid(axis="y", alpha=.2)
+axes[1].axhline(sample[0]["fixed_price_pct"], color=GREY, ls=":", label="Fixed price limit")
+for ax in axes:
+    ax.legend(frameon=False, loc="upper left" if ax is axes[0] else "lower right")
+fig.suptitle("Vietnamese export adjustment under a tariff on China", fontsize=15, fontweight="bold", y=.96)
+export(fig, "supply_equilibrium", f"Illustrative CES equilibrium  |  {benchmark['year']} weights, substitution elasticity {benchmark['sigma']}, China tariff {benchmark['china_tariff']:.0%}. Lines connect discrete cases.")

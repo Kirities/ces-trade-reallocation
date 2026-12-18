@@ -30,3 +30,21 @@ def allocate(weights, sigma, tariffs=(0, 0, 0), costs=(1, 1, 1), expenditure=100
     customs = tuple(expenditure*s/(1+t) for s, t in zip(shares, tariffs))
     revenue = sum(v*t for v, t in zip(customs, tariffs))
     return Allocation(shares, price, customs, revenue, expenditure/price, expenditure*(price-1))
+def clear_supply(weights, sigma, china_tariff, elasticity):
+    """Vietnamese supply relative to baseline is p**elasticity, p initially one."""
+    if not isfinite(elasticity) or elasticity < 0:
+        raise ValueError("Expected finite nonnegative supply elasticity")
+    tariffs = (0, china_tariff, 0)
+    initial = allocate(weights, sigma, tariffs)
+    base = 100 * weights[0]
+    # At the upper bound even spending the initial receipts buys only Q0.
+    low, high = 1., max(1., initial.customs[0] / base)
+    for _ in range(80):
+        price = (low + high) / 2
+        market = allocate(weights, sigma, tariffs, (price, 1, 1))
+        demand = market.customs[0] / (base * price)
+        if demand > price ** elasticity:
+            low = price
+        else:
+            high = price
+    return price, demand, market

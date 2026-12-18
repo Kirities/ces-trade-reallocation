@@ -51,7 +51,17 @@ def main():
             if link.startswith(('http:','https:','mailto:','#')): continue
             if not (p.parent/link.split('#')[0]).exists(): broken.append(f'{p.relative_to(ROOT)}: {link}')
     checks['relative_links_resolve']=not broken
-    checks['four_png_and_svg_pairs']=all((ROOT/'figures'/f'{name}.{ext}').is_file() for name in ['trade_reallocation','growth_decomposition','scenario_sensitivity','cost_tariff_frontier'] for ext in ['png','svg'])
+    supply = load_csv('results/supply_equilibrium.csv')
+    keys = ('year', 'sigma', 'china_tariff', 'supply_elasticity')
+    cases = set(itertools.product(cfg['calibration_years'], cfg['elasticities'],
+                                  cfg['china_tariffs'], cfg['supply_elasticities']))
+    checks['supply_cases'] = len(supply) == len(cases) and {
+        tuple(float(r[k]) for k in keys) for r in supply} == cases
+    checks['supply_clearing'] = all(
+        math.isclose(1+float(r['quantity_pct'])/100, (1+float(r['price_pct'])/100)**float(r['supply_elasticity']))
+        and math.isclose(1+float(r['receipts_pct'])/100,
+                         (1+float(r['price_pct'])/100)*(1+float(r['quantity_pct'])/100)) for r in supply)
+    checks['five_png_and_svg_pairs']=all((ROOT/'figures'/f'{name}.{ext}').is_file() for name in ['trade_reallocation','growth_decomposition','scenario_sensitivity','cost_tariff_frontier','supply_equilibrium'] for ext in ['png','svg'])
     record={'status':'passed' if all(checks.values()) else 'failed','python':platform.python_version(),'checks':checks,'broken_links':broken,'annual_records':45,'allocation_parameterizations':288,'scenario_records':len(grid),'validation_scope':'Automated local consistency checks; not human review or causal validation.'}
     (ROOT/'results/validation.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(record,indent=2))
