@@ -26,6 +26,32 @@ Faced with a hypothetical 25% tariff on Chinese goods, U.S. buyers can switch to
 
 With unit supply elasticity in Vietnam, the same tariff raises shipment volume by **2.28%** and export revenue by **4.62%**. Under fixed capacity, revenue still grows 2.87% entirely through prices.
 
+## Timing effects in the growth decomposition
+
+The annual series contains two unusually informative transitions. In 2018 the United States bought USD 2.66 billion more goods from Vietnam, yet Vietnam lost share because total imports grew faster. In 2019 imports from Vietnam rose by another USD 17.30 billion as the overall market contracted. In 2020 both Vietnam and China gained share in a shrinking market, even though U.S. purchases from China declined in dollars. The denominator matters whenever a change in bilateral sales is interpreted as a shift in sourcing.
+
+The headline calculation weights the entire change in share by the average of the 2017 and 2024 market sizes. Applying this rule separately to adjacent years and adding the results gives **USD 57.79 billion** in share gains and USD 32.05 billion from market growth. The share contribution falls to **64.32%**. Large gains in 2019 and 2020 occurred while the U.S. market was relatively small. When the market later expanded, Vietnam already had a larger share. Annual accounting assigns more of those later sales to the expansion of the market.
+
+This difference also helps interpret shorter comparisons. From 2020 to 2024, growth of the U.S. market accounts for USD 35.38 billion of a USD 56.74 billion increase in purchases from Vietnam. Much of the earlier shift in sourcing was already present at the start of that interval. The [annual indicators](results/annual_indicators.csv) provide both levels and shares for constructing alternative windows.
+
+## Following the money through the tariff experiment
+
+Every scenario starts with one hundred dollars of buyer expenditure. The benchmark duty reduces tax-inclusive spending on China from USD 21.59 to USD 12.36. Of that final amount, USD 9.89 reaches the Chinese exporter and USD 2.47 goes to the importing government. Spending on Vietnam rises from USD 1.99 to USD 2.22. Vietnam receives about **2.53% of the expenditure released by China**. The other untaxed origins receive the balance because the common substitution elasticity keeps their relative shares unchanged at fixed prices.
+
+The size of the initial business changes how a percentage gain translates into additional orders. With 2017 weights, Vietnam receives about 23.4 extra cents per hundred dollars. Using 2024 weights reduces the proportional gain from 11.78% to 7.05% but increases the extra receipts to 29.4 cents. By then a smaller fraction of the market is exposed to the assumed Chinese tariff, while a larger fraction of the alternative supply comes from Vietnam. Both comparisons impose a fresh hypothetical shock on the chosen weights.
+
+The relative price of competing suppliers outside China matters too. If Vietnam also faces a 10% tariff, its receipts fall 23.23% at the benchmark elasticity despite a lower tariff than China's. Buyers can move to other origins, and part of their payment for Vietnamese goods now goes to the government. The [cost and tariff frontier](figures/cost_tariff_frontier.png) displays the combinations that preserve initial receipts.
+
+## Producer capacity and constraints on expansion
+
+The [supply experiment](results/supply_equilibrium.csv) allows the price of Vietnamese goods to adjust until orders match available output. Its 216 equilibria vary initial shares, demand substitution, the Chinese tariff and supply responsiveness. A plant that can add shifts at little extra cost is closer to the high-response end of the comparison. A producer with fully committed equipment is closer to the fixed-output case. The curves represent alternative operating conditions. No calendar duration is attached to an elasticity.
+
+![Price, volume and revenue responses as supply becomes more elastic](figures/supply_equilibrium.png)
+
+Domestic value also depends on the inputs required by new orders. Starting from a hypothetical domestic fraction of 50%, the fixed-price gain would preserve initial domestic value even if the fraction fell to 44.73%. Under unit supply elasticity it could fall only to about 47.79%. These cutoffs follow by dividing the starting fraction by the ratio of final to initial receipts. Estimating which side of a cutoff a particular industry occupies would require information about imported components and production by local suppliers.
+
+A product-level investigation would compare sourcing within the same category over time. One especially informative measure is Vietnam's share of all untaxed suppliers. In the fixed-price experiment that ratio stays constant even as Vietnam gains overall. A systematic change in this ratio among otherwise comparable products would direct attention to supplier qualification, differences in production constraints or changing relative costs across those origins.
+
 ## Read the study
 
 - [Research report](docs/en/report.md): question, evidence, interpretation, investment mechanisms, and cooperation implications.
