@@ -14,3 +14,9 @@
 10. **Groningen Growth and Development Centre.** *Penn World Table 10.01.* [Official release page](https://www.rug.nl/ggdc/productivity/pwt/pwt-releases/pwt1001?lang=en). Verification reference for the withdrawn capital-stock comparison; no PWT data are used in the numerical analysis.
 
 Links and metadata were checked on 6 November 2026. Verification depth is stated above; access to an abstract is not presented as a full-text review. The bibliography preserves attribution to external research without importing unsupported claims from the supplied PDF.
+
+## Checks on 18–19 December 2026
+
+Matching the TOTAL rows in sources 1–3 by partner and year for 2010–2024 reproduced all 135 [archived values](../data/raw/census_annual_extract.csv) to USD 0.1 million. Each table supplied 45 values across exports, imports and balances. Balances were checked directly because rounded components can differ slightly from the published balance. The retained report text quotes USD 114.3, 136.5011 and 136.6 billion. Their original vintages remain unresolved. Neither the original PDF nor historical HTML snapshots were recovered in this check.
+
+Source 4 documents tariff actions and supplies no uniform scenario rate. Crossref records and the university and NBER abstracts establish the scope of sources 5 and 6. The IMF abstract and issue contents support the origin distinction in source 7. None supplies the scenario parameters. The [World Bank release](https://www.worldbank.org/en/news/press-release/2024/11/21/world-bank-report-outlines-path-to-high-income-for-viet-nam-through-higher-value-trade-and-economic-reforms) corroborates the upgrading priorities in source 8. Target 17.5 in source 9 specifically addresses least developed countries. Source 10 covers 1950–2019 and cannot directly substantiate a 2021 capital stock.

@@ -14,3 +14,9 @@
 10. **格罗宁根增长与发展中心**：[Penn World Table 10.01 官方发布页面](https://www.rug.nl/ggdc/productivity/pwt/pwt-releases/pwt1001?lang=en)。为撤下的资本存量比较提供核验起点，未在数值分析中使用 PWT 数据。
 
 链接和元数据于 2026 年 11 月 6 日核对。核验深度如上所述，摘要访问不被写成全文审阅。参考来源保留真实外部研究归属，不延续原 PDF 中缺乏支持的论断。
+
+## 2026 年 12 月 18—19 日复核
+
+逐年读取第 1–3 项官方 HTML 表的 TOTAL 行，按伙伴和年份匹配 2010–2024 年的出口、进口与差额。越南、中国和世界各 45 个数值，合计 135 个，均与[存档](../data/raw/census_annual_extract.csv)一致，精度为 10 万美元。差额直接取自官方表，分项四舍五入可能使手算结果略有出入。原报告留存文本中的 114.3、136.5011 和 136.6 十亿美元无法还原到同一版次，复核仅确认当前表值，未重新取得原 PDF 或更早的网页快照。
+
+第 4 项列出关税行动，不能据此推算情景中的统一税率。第 5、6 项以 Crossref 记录及高校、NBER 摘要核对研究范围，第 7 项按 IMF 摘要与当期目录核对来源地差异化假设。三者均未提供本文的情景参数。第 8 项的升级建议见[世界银行发布说明](https://www.worldbank.org/en/news/press-release/2024/11/21/world-bank-report-outlines-path-to-high-income-for-viet-nam-through-higher-value-trade-and-economic-reforms)。第 9 项的 17.5 专指最不发达国家。第 10 项覆盖 1950–2019 年，不能直接支持 2021 年的资本存量数值。

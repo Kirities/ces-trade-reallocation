@@ -32,7 +32,7 @@
 
 ## 3. 数据与描述性设计
 
-数据集包含美国与越南、中国以及所有国家之间的年度出口、进口和差额，共 45 条国家（地区汇总）—年份观测。[越南表](https://www.census.gov/foreign-trade/balance/c5520.html)、[中国表](https://www.census.gov/foreign-trade/balance/c5700.html)及[全球表](https://www.census.gov/foreign-trade/balance/c0015.html)均采用非季调、名义百万美元商品贸易口径。年度 TOTAL 行于 2026 年 11 月 6 日提取；归档保存的是页面表格行的提取结果，并非完整 HTML 镜像。
+数据集包含美国与越南、中国以及所有国家之间的年度出口、进口和差额，共 45 条国家（地区汇总）—年份观测。[越南表](https://www.census.gov/foreign-trade/balance/c5520.html)、[中国表](https://www.census.gov/foreign-trade/balance/c5700.html)及[全球表](https://www.census.gov/foreign-trade/balance/c0015.html)均采用非季调、名义百万美元商品贸易口径。年度 TOTAL 行于 2026 年 11 月 6 日提取；归档保存的是页面表格行的提取结果，并非完整 HTML 镜像。 [复核记录](../../references/references.zh-CN.md)显示，135 个表值均与官方年度总计一致。
 
 全文统一使用美国报告的自越南进口额。不能将其与越南报告的对美出口额直接拼接，因为估价、时间、覆盖范围及归属可能不同。世界其他地区的进口额由全球总额减去越南和中国得到；它是会计汇总，并不意味着这些供应者经济上同质。
 

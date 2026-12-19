@@ -32,7 +32,7 @@ For electronics in particular, the division of tasks matters. A rise in assembly
 
 ## 3. Data and descriptive design
 
-The dataset contains annual U.S. exports, imports, and balances for Vietnam, China, and all countries, giving 45 partner-year rows. The [Census Vietnam](https://www.census.gov/foreign-trade/balance/c5520.html), [China](https://www.census.gov/foreign-trade/balance/c5700.html), and [world](https://www.census.gov/foreign-trade/balance/c0015.html) tables use nominal million U.S. dollars and non-seasonally-adjusted goods data. Annual TOTAL rows were extracted on 6 November 2026. The archive is an extract of rendered table rows, not a complete HTML mirror.
+The dataset contains annual U.S. exports, imports, and balances for Vietnam, China, and all countries, giving 45 partner-year rows. The [Census Vietnam](https://www.census.gov/foreign-trade/balance/c5520.html), [China](https://www.census.gov/foreign-trade/balance/c5700.html), and [world](https://www.census.gov/foreign-trade/balance/c0015.html) tables use nominal million U.S. dollars and non-seasonally-adjusted goods data. Annual TOTAL rows were extracted on 6 November 2026. The archive is an extract of rendered table rows, not a complete HTML mirror. A [second extraction](../../references/references.md) matched all 135 published values.
 
 American imports from Vietnam are consistently used throughout. They should not be silently spliced with Vietnam-reported exports, which may differ in valuation, timing, coverage, and attribution. The remainder-of-world series subtracts Vietnam and China from the world total; it is an accounting aggregate rather than a homogeneous observed supplier.
 
