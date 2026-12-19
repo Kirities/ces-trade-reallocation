@@ -1,18 +1,20 @@
-# Vietnam’s share of U.S. imports and its response to tariff shocks
+# CES-Based Analysis of Tariff Shocks and Trade Reallocation
+
+*Market shares, supply elasticity and export revenue in Vietnam’s trade with the United States, 2010–2024*
 
 [中文版本](../zh-CN/report.md) · [Methods](methods.md) · [Evidence audit](evidence-audit.md)
 
-**Evidence from Vietnam, 2010-2024**
+**Keywords**  Armington demand · Trade diversion · Supply elasticity
 
 ## Abstract
 
 U.S. goods imports from Vietnam rose from $46.48 billion in 2017 to $136.32 billion in 2024. At the average market size across those two years, Vietnam’s 2.19 percentage point share gain accounts for $61.36 billion, or **68.30%** of the increase. Market expansion accounts for the remaining $28.48 billion.
 
-How much additional output would a tariff advantage generate? A three-origin CES model fixes U.S. spending, uses 2017 import shares and sets the substitution elasticity to four. A hypothetical 25% tariff on China raises Vietnamese receipts by **11.78%** at fixed producer prices. An independent Vietnamese cost increase of **3.86%** erases the gain. At 5%, receipts fall **3.15%** below baseline.
+A three-origin CES model fixes U.S. spending, uses 2017 import shares and sets the substitution elasticity to four. A hypothetical 25% tariff on China raises Vietnamese receipts by **11.78%** at fixed producer prices. An independent Vietnamese cost increase of **3.86%** erases the gain. At 5%, receipts fall **3.15%** below baseline.
 
 With unit supply elasticity in Vietnam, the same tariff raises shipment volume by **2.28%** and export revenue by **4.62%**. Under fixed capacity, revenue still grows 2.87% entirely through prices.
 
-## 1. When did Vietnam begin gaining market share?
+## 1. Vietnam’s position in the U.S. import market
 
 Vietnam gained 1.21 percentage points of market share in 2010–2017. Over the next seven years its share rose faster, even as compound annual growth in nominal shipments slowed from 17.68% to 16.62%. The difference reflects changes in overall U.S. import demand.
 
@@ -48,7 +50,7 @@ Vietnam's expansion also predates 2018. A comparison that treats its entire subs
 
 The U.S. goods deficit with Vietnam reached USD 123.25 billion in 2024. The balance records gross bilateral flows, including the value of inputs sourced elsewhere.
 
-## 5. How much growth reflects a larger market?
+## 5. Market expansion and changes in import shares
 
 Write Vietnam shipments as total U.S. imports multiplied by Vietnam's import share. The symmetric decomposition allocates their interaction equally to the market-size and share-shift components. It assigns USD 28.48 billion, or 31.70%, to market expansion and USD 61.36 billion, or 68.30%, to changing share over 2017-2024.
 
@@ -58,7 +60,7 @@ The share component measures growth beyond proportional expansion of the U.S. ma
 
 Alternative windows are included in the output table: 2010-2017, 2017-2019, 2019-2024, 2020-2024, and 2022-2023. These windows show why a single selected baseline should not substitute for a research design. No significance tests or confidence intervals are attached to identities calculated from published totals.
 
-## 6. How tariffs and production costs affect sourcing
+## 6. Tariffs, production costs and sourcing decisions
 
 The scenario model allocates a fixed USD 100 of tariff-inclusive import expenditure across Vietnam, China, and the rest of the world. It uses [Armington's origin-differentiation principle](https://www.elibrary.imf.org/view/journals/024/1969/001/article-A007-en.xml), normalized benchmark prices, and observed expenditure weights. Elasticities and tariff wedges are assumptions, not estimates.
 
@@ -74,7 +76,7 @@ The scenario grid varies the calibration year (2017, 2019, 2024), substitution e
 
 ![Boundary between positive and negative receipt changes in the illustrative cost-tariff space.](../../figures/cost_tariff_frontier.png)
 
-### 6.1 How much of the gain requires additional production?
+### 6.1 Supply elasticity and the output response
 
 The fixed-price experiment allows Vietnamese suppliers to expand at unchanged prices. To isolate capacity constraints, a second experiment fixes competing producer prices and lets the Vietnamese export price clear the market. Each supply curve passes through the initial allocation. Only the tariff on China changes. The [216 equilibria](../../results/supply_equilibrium.csv) combine three sets of weights, four substitution elasticities, three tariffs and six supply responses.
 
@@ -91,6 +93,10 @@ The fixed-price experiment allows Vietnamese suppliers to expand at unchanged pr
 With 2017 weights and substitution elasticity four, even a supply elasticity of ten leaves volume growth 3.46 percentage points below the fixed-price limit. When capacity binds, suppliers can charge more for existing output. Sales revenue can therefore grow without additional output or jobs. Unit elasticity divides log revenue growth equally between price and volume, with an interaction in percentage changes.
 
 The 2.87% clearing price increase at fixed capacity lies below the 3.86% revenue boundary. At the former price the initial quantity still sells. At the latter, volume has already declined enough to offset higher prices. An autonomous cost increase shifts the supply schedule, whereas demand diversion moves suppliers along it. Both mechanisms can raise prices while having opposite implications for volume.
+
+### 6.2 Price and volume contributions to export receipts
+
+For a producer price change of p and a shipment change of q, receipts change by p + q + pq. With unit supply elasticity and a 25% tariff on China, prices and shipments each rise 2.282%. Their interaction adds 0.052 percentage points, bringing the total to 4.615% before rounding. At a supply elasticity of ten, shipments account for 8.32 points of the 9.19% revenue increase. The same tariff can therefore raise receipts through higher unit prices or larger shipments, depending on how quickly output can expand. [Underlying estimates](../../results/supply_equilibrium.csv)
 
 ## 7. From export revenue to domestic value capture
 
